@@ -100,9 +100,9 @@ A healthcare technology platform focused on improving access to healthcare servi
 
 <p align="left">
   <a href="https://github.com/WebHav0cx">
-    <img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/>
+    <img src="https://skillicons.dev/icons?i=github" width="25" alt="GitHub"/>
   </a>
   <a href="https://x.com/WebHav0cx">
-    <img src="https://cdn.simpleicons.org/x/white" width="35" alt="X"/>
+    <img src="https://cdn.simpleicons.org/x/white" width="25" alt="X"/>
   </a>
 </p>
