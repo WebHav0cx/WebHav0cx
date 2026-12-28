@@ -98,4 +98,11 @@ A healthcare technology platform focused on improving access to healthcare servi
 
 ### 🤝 Let's Connect
 
-- GitHub: [@WebHav0cx](https://github.com/WebHav0cx)
+<p align="left">
+  <a href="https://github.com/WebHav0cx">
+    <img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/>
+  </a>
+  <a href="https://x.com/WebHav0cx">
+    <img src="https://cdn.simpleicons.org/x/white" width="35" alt="X"/>
+  </a>
+</p>
