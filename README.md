@@ -67,16 +67,36 @@ I'm particularly interested in exploring how architectural approaches, formal te
 - Containerisation and deployment with Docker.
 - Automated software testing and CI/CD practices.
 
+
 ### 📌 Featured Projects
 
-I'm continuously building and improving projects that demonstrate my development skills, engineering interests, and approach to solving practical problems.
+#### 🏫 Nexus - School Management System
 
-Check out my repositories to explore my work.
+A school management application designed to streamline academic and administrative operations across multiple user roles.
+
+**Key Features & Areas of Work**
+- Role-based dashboards for administrators, teachers, and parents.
+- Student, teacher, and parent management.
+- Attendance tracking and approval workflows.
+- Class management, assignments, and academic results.
+- Announcements and communication workflows.
+- Multi-tenant school management architecture.
+
+**Focus:** Frontend development, role-based interfaces, application workflows, and software architecture.
+
+#### 🏥 MedAtlas - Healthcare Technology Platform
+
+A healthcare technology platform focused on improving access to healthcare services and connecting healthcare providers.
+
+**Key Areas of Work**
+- Developing interfaces for different user roles.
+- Role-specific dashboard development.
+- Contributing to the frontend implementation of the platform.
+- Exploring healthcare service discovery and provider connectivity.
+- Supporting the development of user-centred healthcare workflows.
+
+**Focus:** Frontend engineering, API integration, user experience, and healthcare technology.
 
 ### 🤝 Let's Connect
 
 - GitHub: [@WebHav0cx](https://github.com/WebHav0cx)
-
----
-
-*Building software, exploring systems, and learning continuously.*
