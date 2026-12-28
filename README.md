@@ -70,7 +70,7 @@ I'm particularly interested in exploring how architectural approaches, formal te
 
 ### 📌 Featured Projects
 
-#### 🏫 Nexus - School Management System
+#### 🏫 [Nexus – School Management System](nexus-school-mangement-system.vercel.app/)
 
 A school management application designed to streamline academic and administrative operations across multiple user roles.
 
@@ -80,22 +80,21 @@ A school management application designed to streamline academic and administrati
 - Attendance tracking and approval workflows.
 - Class management, assignments, and academic results.
 - Announcements and communication workflows.
-- Multi-tenant school management architecture.
 
 **Focus:** Frontend development, role-based interfaces, application workflows, and software architecture.
 
-#### 🏥 MedAtlas - Healthcare Technology Platform
+#### 🏥 [MedAtlas – Healthcare Technology Platform](https://medatlas-theta.vercel.app/)
 
 A healthcare technology platform focused on improving access to healthcare services and connecting healthcare providers.
 
 **Key Areas of Work**
 - Developing interfaces for different user roles.
 - Role-specific dashboard development.
-- Contributing to the frontend implementation of the platform.
-- Exploring healthcare service discovery and provider connectivity.
-- Supporting the development of user-centred healthcare workflows.
+- Frontend implementation and API integration.
+- Healthcare service discovery and provider connectivity.
+- User-centred healthcare workflows.
 
-**Focus:** Frontend engineering, API integration, user experience, and healthcare technology.
+**Focus:** Frontend engineering, API integration, and healthcare technology.
 
 ### 🤝 Let's Connect
 
